@@ -35,7 +35,7 @@ python Placify.py
 4. Open the local URL displayed in the terminal.
 
 ## Author
-K. Indusri
+D K Mounika
 
 ## License
 This project is created for educational purposes.
