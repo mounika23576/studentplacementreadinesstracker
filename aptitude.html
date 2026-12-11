@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPRT | Aptitude Assessment</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <div class="form-box">
+
+        <h1>🧠 Aptitude Assessment</h1>
+
+        <div class="progress-container">
+            <div class="progress-bar" style="width:66%;"></div>
+        </div>
+
+        <p class="step-text">Step 4 of 6</p>
+
+        <form id="aptitudeForm">
+
+    <label>Quantitative Aptitude (%)</label>
+    <input
+        type="number"
+        id="quantitative"
+        placeholder="Enter Quantitative Score"
+        min="0"
+        max="100"
+        required>
+
+    <label>Logical Reasoning (%)</label>
+    <input
+        type="number"
+        id="logical"
+        placeholder="Enter Logical Reasoning Score"
+        min="0"
+        max="100"
+        required>
+
+    <label>Verbal Ability (%)</label>
+    <input
+        type="number"
+        id="verbal"
+        placeholder="Enter Verbal Ability Score"
+        min="0"
+        max="100"
+        required>
+
+    <div class="button-group">
+
+    <button 
+    type="button" 
+    class="back-btn"
+    onclick="history.back()">
+
+        ⬅ Back
+
+    </button>
+
+
+    <button 
+    type="submit"
+    class="next-btn">
+
+        Next ➜
+
+    </button>
+
+</div>
+
+</form>
+
+    </div>
+
+</div>
+<script src="../js/app.js"></script>
+</body>
+</html>

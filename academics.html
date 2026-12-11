@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SPRT | Academic Details</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+<div class="form-box">
+
+<h1>🎓 SPRT</h1>
+
+<h2>📚 Academic Details</h2>
+
+<div class="progress-container">
+
+<div class="progress-bar" style="width:33%"></div>
+
+</div>
+
+<p class="step-text">Step 2 of 6</p>
+
+<form action="coding.html" id="academicForm">
+
+<label>Current CGPA</label>
+
+<input
+type="number"
+id="cgpa"
+placeholder="Example : 8.45"
+min="0"
+max="10"
+step="0.01"
+required>
+
+<label>Current Percentage</label>
+
+<input
+type="number"
+id="percentage"
+placeholder="Example : 82"
+min="0"
+max="100"
+required>
+
+<label>Current Active Backlogs</label>
+
+<input
+type="number"
+id="backlogs"
+placeholder="Example : 0"
+min="0"
+required>
+
+<label>Attendance Percentage</label>
+
+<input
+type="number"
+id="attendance"
+placeholder="Example : 90"
+min="0"
+max="100"
+required>
+
+<div class="button-group">
+
+    <button 
+    type="button" 
+    class="back-btn"
+    onclick="history.back()">
+
+        ⬅ Back
+
+    </button>
+
+
+    <button 
+    type="submit"
+    class="next-btn">
+
+        Next ➜
+
+    </button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+<script src="../js/app.js"></script>
+</body>
+
+</html>

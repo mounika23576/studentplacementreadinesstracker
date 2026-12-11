@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SPRT | Placement Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+    <h2>🎓 SPRT</h2>
+
+    <ul>
+
+        <li>🏠 Dashboard</li>
+
+    </ul>
+
+</div>
+
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<div class="main-content">
+
+
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="topbar">
+
+    <h1>
+        👋 Welcome,
+        <span id="studentName">Student</span>
+    </h1>
+
+    <p>
+        🎯 Your Personalized Placement Readiness Report
+    </p>
+
+</div>
+
+
+
+<!-- ================= BUTTONS ================= -->
+
+
+<div class="dashboard-actions">
+
+
+    <button 
+    class="back-btn"
+    onclick="goBack()">
+
+        ⬅ Back
+
+    </button>
+
+
+    <button 
+    class="logout-btn"
+    onclick="logout()">
+
+        🚪 Logout
+
+    </button>
+
+
+</div>
+
+
+
+
+
+<!-- ================= OVERALL SCORE ================= -->
+
+
+<div class="dashboard-card overall-card">
+
+
+<h2>🎯 Overall Placement Readiness</h2>
+
+
+<p id="overallScore">
+
+0%
+
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- ================= SCORE CARDS ================= -->
+
+
+<div class="dashboard-cards">
+
+
+
+<div class="dashboard-card">
+
+<h2>📚 Academics</h2>
+
+<h3>CGPA</h3>
+
+<p id="cgpaValue">0</p>
+
+</div>
+
+
+
+
+<div class="dashboard-card">
+
+<h2>💻 Coding</h2>
+
+<h3>Score</h3>
+
+<p id="codingValue">0</p>
+
+</div>
+
+
+
+
+<div class="dashboard-card">
+
+<h2>🧠 Aptitude</h2>
+
+<h3>Average</h3>
+
+<p id="aptitudeValue">0%</p>
+
+</div>
+
+
+
+
+<div class="dashboard-card">
+
+<h2>🎤 Interview</h2>
+
+<h3>Average</h3>
+
+<p id="interviewValue">0%</p>
+
+</div>
+
+
+
+
+<div class="dashboard-card">
+
+<h2>📄 Resume</h2>
+
+<h3>ATS Score</h3>
+
+<p id="resumeValue">0%</p>
+
+</div>
+
+
+
+
+<div class="dashboard-card">
+
+<h2>🏆 Readiness Level</h2>
+
+<h3>Status</h3>
+
+<p id="readinessLevel">
+
+Pending
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ================= PERFORMANCE SUMMARY ================= -->
+
+
+<div class="analysis-box">
+
+
+<h2>📈 Performance Summary</h2>
+
+
+
+<div class="score-grid">
+
+
+<div class="score-card">
+
+<h3>📚 Academics</h3>
+
+<p id="academicScore">
+
+0 / 100
+
+</p>
+
+</div>
+
+
+
+
+<div class="score-card">
+
+<h3>💻 Coding</h3>
+
+<p id="codingScore">
+
+0 / 100
+
+</p>
+
+</div>
+
+
+
+
+<div class="score-card">
+
+<h3>🧠 Aptitude</h3>
+
+<p id="aptitudeScore">
+
+0 / 100
+
+</p>
+
+</div>
+
+
+
+
+<div class="score-card">
+
+<h3>🎤 Interview</h3>
+
+<p id="interviewScore">
+
+0 / 100
+
+</p>
+
+</div>
+
+
+
+
+<div class="score-card">
+
+<h3>📄 Resume</h3>
+
+<p id="resumeScore">
+
+0 / 100
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= STRENGTHS ================= -->
+
+
+<div class="analysis-box">
+
+
+<h2>💪 Your Strengths</h2>
+
+
+<ul id="strengths">
+
+<li>
+Complete the assessment to view your strengths.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= IMPROVEMENTS ================= -->
+
+
+<div class="analysis-box">
+
+
+<h2>📌 Areas to Improve</h2>
+
+
+<ul id="improvements">
+
+
+<li>
+Complete the assessment to receive recommendations.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= COMPANIES ================= -->
+
+
+<div class="analysis-box">
+
+
+<h2>🏢 Eligible Companies</h2>
+
+
+<ul id="companies">
+
+
+<li>
+Company eligibility will be calculated after assessment.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= RECOMMENDATIONS ================= -->
+
+
+<div class="analysis-box">
+
+
+<h2>💡 Personalized Recommendations</h2>
+
+
+<ul id="recommendations">
+
+
+<li>
+Finish all sections to receive personalized guidance.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+<h2>
+🎓 Student Placement Readiness Tracker
+</h2>
+
+
+<p>
+Track • Improve • Get Placed 🚀
+</p>
+
+
+<p>
+© SPRT | All Rights Reserved
+</p>
+
+
+</footer>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+
+<script src="js/app.js"></script>
+
+
+
+<script>
+
+
+function goBack(){
+
+    window.history.back();
+
+}
+
+
+
+function logout(){
+
+
+    localStorage.clear();
+
+
+    window.location.href="index.html";
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

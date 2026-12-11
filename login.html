@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPRT | Student Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="login-container">
+
+
+    <div class="login-box">
+
+
+        <h1>🎓 SPRT</h1>
+
+        <h2>Student Login</h2>
+
+
+        <form id="loginForm">
+
+
+            <input 
+                type="text"
+                id="username"
+                placeholder="👤 Enter Username"
+                required
+            >
+
+
+            <input 
+                type="password"
+                id="password"
+                placeholder="🔒 Enter Password"
+                minlength="8"
+                maxlength="20"
+                required
+            >
+
+
+            <small style="color:#FFD700;">
+                Password must be between 8 and 20 characters.
+            </small>
+
+
+            <button type="submit">
+                🚀 Login
+            </button>
+
+
+        </form>
+
+
+        <br>
+
+
+        <p>
+            New Student?
+            <a href="pages/student.html">
+                Register Here
+            </a>
+        </p>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+const loginForm = document.getElementById("loginForm");
+
+
+loginForm.addEventListener("submit", function(e){
+
+
+    e.preventDefault();
+
+
+    let username = document.getElementById("username").value.trim();
+
+    let password = document.getElementById("password").value;
+
+
+
+    if(username === ""){
+
+        alert("Please enter username");
+
+        return;
+
+    }
+
+
+    if(password.length < 8){
+
+        alert("Password must contain minimum 8 characters");
+
+        return;
+
+    }
+
+
+
+    // Save login information
+
+    localStorage.setItem("loginUser", username);
+
+
+
+    // Go to student details page
+
+    window.location.href = "pages/student.html";
+
+
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>

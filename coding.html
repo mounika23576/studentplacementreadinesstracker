@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPRT | Coding Skills</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <div class="form-box">
+
+        <h1>💻 Coding Skills</h1>
+
+        <div class="progress-container">
+            <div class="progress-bar" style="width:50%"></div>
+        </div>
+
+        <p class="step-text">Step 3 of 6</p>
+
+        <form id="codingForm">
+
+    <label>Programming Language</label>
+
+    <select id="language" required>
+        <option value="">Select Language</option>
+        <option>Python</option>
+        <option>Java</option>
+        <option>Java</option>
+        <option>C</option>
+        <option>C++</option>
+        <option>JavaScript</option>
+    </select>
+
+    <label>DSA Problems Solved</label>
+    <input
+        type="number"
+        id="dsa"
+        placeholder="Example: 150"
+        min="0"
+        required>
+
+    <label>LeetCode Problems Solved</label>
+    <input
+        type="number"
+        id="leetcode"
+        placeholder="Example: 120"
+        min="0">
+
+    <label>HackerRank Score</label>
+    <input
+        type="number"
+        id="hackerrank"
+        placeholder="Example: 1500"
+        min="0">
+
+    <label>GitHub Projects</label>
+    <input
+        type="number"
+        id="github"
+        placeholder="Example: 5"
+        min="0">
+
+    <div class="button-group">
+
+    <button 
+    type="button" 
+    class="back-btn"
+    onclick="history.back()">
+
+        ⬅ Back
+
+    </button>
+
+
+    <button 
+    type="submit"
+    class="next-btn">
+
+        Next ➜
+
+    </button>
+
+</div>
+</form>
+
+    </div>
+
+</div>
+<script src="../js/app.js"></script>
+</body>
+</html>
